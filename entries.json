@@ -1,12 +1,13 @@
 {
- "updatedAt": 1795863567527,
+ "updatedAt": 1795891250408,
  "days": [
-  "11-28"
+  "11-28",
+  "11-29"
  ],
  "entries": {},
  "log": {
   "arena": {
-   "found": 18,
+   "found": 20,
    "matched": 0,
    "unmatched": [
     "ARENA NIGHT (15% ITM)",
@@ -14,29 +15,23 @@
     "THE GLADIATOR DASH (15%ITM)",
     "SATELLITE FOR THE GLADIATOR DASH 1IN6",
     "COLOSSEUM ARENA EXPRESS",
-    "[MAIN] SATURN CHRONICLES"
+    "[MAIN] SOLINVICTUS",
+    "IMPERIAL SECRETS"
    ]
   },
   "center": {
-   "found": 13,
+   "found": 6,
    "matched": 0,
    "unmatched": [
-    "CenterP Fast & Furious - GTD 100 Entries",
-    "CPM MINI HIGHROLLER - GTD 30 ENTRIES",
-    "CenterP Daily - GTD 100 Entries",
-    "CenterP Satellite For MINI HIGHROLLER -  GTD 4 tickets",
-    "𝗖𝗘𝗡𝗧𝗘𝗥-𝗣 𝗡𝗔𝗩𝗜 𝗡𝗜𝗚𝗛𝗧𝗛𝗔𝗪𝗞 - GTD 100 ENTRIES - ( LIVE STREAM )",
-    "𝗦𝗔𝗧𝗘𝗟𝗟𝗜𝗧𝗘 𝗙𝗢𝗥 𝗡𝗔𝗩𝗜 𝗡𝗜𝗚𝗛𝗧𝗛𝗔𝗪𝗞 -  GTD 4 tickets",
+    "CENTER-P VIOLET VIPER",
+    "CenterP Satellite For VIOLET VIPER -  GTD 4 tickets",
     "CenterP MORNING DEEPSTACK - GTD 100 Entries"
    ]
   },
   "royal": {
-   "found": 957,
+   "found": 955,
    "matched": 0,
-   "unmatched": [
-    "TEST TIMEBANK",
-    "PAUSED"
-   ]
+   "unmatched": []
   },
   "gl": {
    "found": 0,
