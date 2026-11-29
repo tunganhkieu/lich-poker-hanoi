@@ -1,12 +1,13 @@
 {
- "updatedAt": 1795950493373,
+ "updatedAt": 1795979547813,
  "days": [
-  "11-29"
+  "11-29",
+  "11-30"
  ],
  "entries": {},
  "log": {
   "arena": {
-   "found": 20,
+   "found": 18,
    "matched": 0,
    "unmatched": [
     "ARENA NIGHT (15% ITM)",
@@ -14,30 +15,32 @@
     "THE GLADIATOR DASH (15%ITM)",
     "SATELLITE FOR THE GLADIATOR DASH 1IN6",
     "COLOSSEUM ARENA EXPRESS",
-    "[MAIN] SOLINVICTUS",
-    "IMPERIAL SECRETS"
+    "[MAIN] LUNA CLASH"
    ]
   },
   "center": {
-   "found": 15,
+   "found": 6,
    "matched": 0,
    "unmatched": [
-    "Evening DeepStack Turbo - GTD 10 Entries",
-    "CenterP Fast & Furious - GTD 100 Entries",
-    "CPM MINI HIGHROLLER - GTD 30 ENTRIES",
-    "CenterP Daily - GTD 100 Entries",
-    "CenterP Satellite For MINI HR -  GTD 4 tickets",
-    "CENTER-P VIOLET VIPER",
-    "CenterP Satellite For VIOLET VIPER -  GTD 4 tickets",
+    "CTP SCARLET SNAKE- GTD 100 ENTRIES- LIVE STREAM",
+    "CenterP Satellite For SCARLET SNAKE -  GTD 4 tickets",
     "CenterP MORNING DEEPSTACK - GTD 100 Entries"
    ]
   },
   "royal": {
-   "found": 957,
+   "found": 966,
    "matched": 0,
    "unmatched": [
-    "SUPER HIGHROLLER FINAL DAY- LIVESTREAM FINAL TABLE",
-    "PAUSED"
+    "S1 - SATELLITE TO RPT GRAND OPENER - 1 IN 10",
+    "#1 - RPT GRAND OPENER - DAY 1A",
+    "S2 - SATELLITE TO RPT HIGH ROLLER OPENER - 1 IN 10",
+    "#2 - RPT HIGH ROLLER OPENER - DAY 1",
+    "#3 - RPT DEEPSTACK TURBO",
+    "#1 - RPT GRAND OPENER - DAY 1B",
+    "#4 - RPT MINI DEEPSTACK (25% ITM)",
+    "#5 - RPT MINI HIGH ROLLER",
+    "S3 - SATELLITE FOR 20M CREDIT TICKET- 1 IN 10",
+    "#6 - RPT RELAX EVENT (25% ITM)"
    ]
   },
   "gl": {
