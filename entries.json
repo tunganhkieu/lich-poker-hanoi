@@ -1,7 +1,6 @@
 {
- "updatedAt": 1795891250408,
+ "updatedAt": 1795950493373,
  "days": [
-  "11-28",
   "11-29"
  ],
  "entries": {},
@@ -20,18 +19,26 @@
    ]
   },
   "center": {
-   "found": 6,
+   "found": 15,
    "matched": 0,
    "unmatched": [
+    "Evening DeepStack Turbo - GTD 10 Entries",
+    "CenterP Fast & Furious - GTD 100 Entries",
+    "CPM MINI HIGHROLLER - GTD 30 ENTRIES",
+    "CenterP Daily - GTD 100 Entries",
+    "CenterP Satellite For MINI HR -  GTD 4 tickets",
     "CENTER-P VIOLET VIPER",
     "CenterP Satellite For VIOLET VIPER -  GTD 4 tickets",
     "CenterP MORNING DEEPSTACK - GTD 100 Entries"
    ]
   },
   "royal": {
-   "found": 955,
+   "found": 957,
    "matched": 0,
-   "unmatched": []
+   "unmatched": [
+    "SUPER HIGHROLLER FINAL DAY- LIVESTREAM FINAL TABLE",
+    "PAUSED"
+   ]
   },
   "gl": {
    "found": 0,
