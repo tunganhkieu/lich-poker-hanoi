@@ -1,42 +1,46 @@
 {
- "updatedAt": 1796094521477,
+ "updatedAt": 1796158475829,
  "days": [
-  "12-01"
+  "12-02"
  ],
  "entries": {},
  "log": {
   "arena": {
-   "found": 9,
+   "found": 20,
    "matched": 0,
    "unmatched": [
-    "MEGA SATELLITE FOR ARENA OF GLORY MULTIDAY 1IN6",
+    "ARENA NIGHT (15% ITM)",
+    "HYPER CLASH",
+    "THE GLADIATOR DASH (15%ITM)",
+    "SATELLITE FOR THE GLADIATOR DASH 1IN6",
     "COLOSSEUM ARENA EXPRESS",
-    "[MAIN] MARS BATTLEGROUND"
+    "[MAIN] MERCURY SPEED WAY",
+    "SATELLITE FOR MECURY SPEEDWAY 1IN6"
    ]
   },
   "center": {
    "found": 6,
    "matched": 0,
    "unmatched": [
-    "CTP ORANGE OKAPI- GTD 100 ENTRIES- LIVE STREAM",
-    "CenterP Satellite For ORANGE OKAPI -  GTD 4 tickets",
-    "CenterP MORNING DEEPSTACK - GTD 100 Entries"
+    "CENTER - P YELLOW YETI",
+    "CenterP Satellite For YELLOW YETI  -  GTD 4 tickets",
+    "MORNING DEEPSTACK"
    ]
   },
   "royal": {
-   "found": 972,
+   "found": 976,
    "matched": 0,
    "unmatched": [
-    "#1 - RPT GRAND OPENER - DAY 1C",
-    "S4 - SATELLITE TO RPT GRAND OPENER - 1 IN 10",
-    "S5 - SATELLITE TO RPT HIGH ROLLER DEEPSTACK - 1 IN 10",
-    "#8 - RPT HIGH ROLLER DEEPSTACK",
-    "#2 - RPT HIGH ROLLER OPENER - FINAL DAY",
-    "#9 - NO LIMIT HOLDEM (8-MAX)",
-    "#10 - RPT DEEPSTACK TURBO",
-    "#1 - RPT GRAND OPENER - DAY 1D",
-    "#11 - RPT MINI DEEPSTACK (25% ITM)",
-    "#12 - RPT MINI HIGH ROLLER"
+    "S7 - SATELLITE TO RPT MINI MAIN EVENT - 1 IN 10",
+    "S9 - SATELLITE TO RPT HIGH ROLLER CHAMPIONSHIP - 1 IN 10",
+    "S8 - SATELLITE TO RPT WEDNESDAY CASTLE - 1 IN 10",
+    "#15 - RPT MINI MAIN EVENT - DAY 1A",
+    "#1 - RPT GRAND OPENER - FINAL DAY - LIVE",
+    "#16 - RPT WEDNESDAY CASTLE",
+    "#17 - RPT HIGH ROLLER CHAMPIONSHIP - DAY 1",
+    "#18 - RPT DEEPSTACK TURBO",
+    "#19 - RPT LADY EVENT",
+    "#15 - RPT MINI MAIN EVENT - DAY 1B TURBO"
    ]
   },
   "gl": {
