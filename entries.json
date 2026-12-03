@@ -1,46 +1,45 @@
 {
- "updatedAt": 1796158475829,
+ "updatedAt": 1796260357585,
  "days": [
-  "12-02"
+  "12-03"
  ],
  "entries": {},
  "log": {
   "arena": {
-   "found": 20,
+   "found": 18,
    "matched": 0,
    "unmatched": [
     "ARENA NIGHT (15% ITM)",
     "HYPER CLASH",
-    "THE GLADIATOR DASH (15%ITM)",
-    "SATELLITE FOR THE GLADIATOR DASH 1IN6",
+    "ARENA OF GLORY MULTIDAY - DAY 1B",
     "COLOSSEUM ARENA EXPRESS",
-    "[MAIN] MERCURY SPEED WAY",
-    "SATELLITE FOR MECURY SPEEDWAY 1IN6"
+    "ARENA OF GLORY MULTIDAY - DAY 1A",
+    "SATELLITE FOR ARENA OF GLORY MULTIDAY 1IN6"
    ]
   },
   "center": {
    "found": 6,
    "matched": 0,
    "unmatched": [
-    "CENTER - P YELLOW YETI",
-    "CenterP Satellite For YELLOW YETI  -  GTD 4 tickets",
-    "MORNING DEEPSTACK"
+    "CTP GREEN GECKO- GTD 100 ENTRIES- LIVE STREAM",
+    "CenterP Satellite For GREEN GECKO -  GTD 4 tickets",
+    "CenterP MORNING DEEPSTACK - GTD 100 Entries"
    ]
   },
   "royal": {
-   "found": 976,
+   "found": 1154,
    "matched": 0,
    "unmatched": [
-    "S7 - SATELLITE TO RPT MINI MAIN EVENT - 1 IN 10",
-    "S9 - SATELLITE TO RPT HIGH ROLLER CHAMPIONSHIP - 1 IN 10",
-    "S8 - SATELLITE TO RPT WEDNESDAY CASTLE - 1 IN 10",
-    "#15 - RPT MINI MAIN EVENT - DAY 1A",
-    "#1 - RPT GRAND OPENER - FINAL DAY - LIVE",
-    "#16 - RPT WEDNESDAY CASTLE",
-    "#17 - RPT HIGH ROLLER CHAMPIONSHIP - DAY 1",
-    "#18 - RPT DEEPSTACK TURBO",
-    "#19 - RPT LADY EVENT",
-    "#15 - RPT MINI MAIN EVENT - DAY 1B TURBO"
+    "S11 - SATELLITE TO RPT MINI MAIN EVENT - 1 IN 10",
+    "#15 - RPT MINI MAIN EVENT - DAY 1C - 14% ITM",
+    "S13 - SATELLITE TO RPT HIGH ROLLER CLASSIC - 1 IN 10",
+    "S12 - SATELLITE TO RPT THURSDAY DUKE - 1 IN 10",
+    "#24 - RPT THURSDAY DUKE",
+    "#17 - RPT HIGH ROLLER CHAMPIONSHIP - FINAL DAY",
+    "#25 - RPT HIGH ROLLER CLASSIC",
+    "#26 - RPT DEEPSTACK TURBO",
+    "#15 - RPT MINI MAIN EVENT - DAY 1D TURBO - 14% ITM",
+    "#27 - RPT MINI DEEPSTACK (25% ITM)"
    ]
   },
   "gl": {
