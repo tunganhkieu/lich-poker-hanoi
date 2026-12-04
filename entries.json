@@ -1,50 +1,44 @@
 {
- "updatedAt": 1796392164886,
+ "updatedAt": 1796420609321,
  "days": [
-  "12-04"
+  "12-05"
  ],
  "entries": {},
  "log": {
   "arena": {
-   "found": 18,
+   "found": 15,
    "matched": 0,
    "unmatched": [
     "ARENA NIGHT (15% ITM)",
     "HYPER CLASH",
-    "ARENA OF GLORY MULTIDAY - DAY 1D",
-    "COLOSSEUM ARENA EXPRESS",
-    "ARENA OF GLORY MULTIDAY - DAY 1C",
+    "ARENA OF GLORY MULTIDAY - DAY 1F",
+    "ARENA OF GLORY MULTIDAY - DAY 1E",
     "SATELLITE FOR ARENA OF GLORY MULTIDAY 1IN6"
    ]
   },
   "center": {
-   "found": 24,
+   "found": 9,
    "matched": 0,
    "unmatched": [
-    "CenterP Evening DeepStack Turbo - GTD 10 Entries",
-    "CenterP Fast & Furious - GTD 100 Entries",
-    "CPM MINI HIGHROLLER - GTD 30 ENTRIES",
-    "CenterP Daily - GTD 100 Entries",
-    "CenterP Satellite For MINI HIGHROLLER -  GTD 4 tickets",
-    "BLUE BADGER - GTD 100 ENTRIES",
-    "CenterP Satellite For BLUE BADGER -  GTD 4 tickets",
-    "MORNING DEEPSTACK - GTD 100 ENTRIES"
+    "CENTER-P NAVI NIGHTHAWK - GTD 100 ENTRIES ( LIVE STREAM )",
+    "SATELLITE FOR NAVI NIGHTHAWK -  GTD 4 tickets",
+    "CenterP MORNING DEEPSTACK - GTD 100 Entries"
    ]
   },
   "royal": {
-   "found": 1154,
+   "found": 1150,
    "matched": 0,
    "unmatched": [
-    "S15 - SATELLITE TO RPT CHAMPIONSHIP - 1 IN 10",
-    "S16 - SATELLITE TO RPT FRIDAY VISCOUNT - 1 IN 10",
-    "#31 - RPT CHAMPIONSHIP - DAY 1A - 14% ITM",
-    "#15 - RPT MINI MAIN EVENT - FINAL DAY - LIVE",
-    "#32 - RPT FRIDAY VISCOUNT",
-    "#33 - RPT SUPER STAR CHALLENGE - DAY 1",
-    "#34 - RPT DEEPSTACK TURBO",
-    "#35 - RPT MINI DEEPSTACK (25% ITM)",
-    "#36 - RPT MINI HIGH ROLLER",
-    "S18 - SATELLITE FOR 20M CREDIT TICKET- 1 IN 10"
+    "S19 - SATELLITE TO RPT CHAMPIONSHIP - 1 IN 10 ( 2 tICKETS)",
+    "S21 - SATELLITE TO HIGH ROLLER PRIME - 1 IN 10",
+    "#31 - RPT CHAMPIONSHIP - DAY 1B - 14% ITM",
+    "S20 - SATELLITE TO RPT SATURDAY KING - 1 IN 10",
+    "#39 - RPT SATURDAY KING",
+    "#40 - RPT HIGH ROLLER PRIME",
+    "#41 - RPT DEEPSTACK TURBO",
+    "#42 - RPT MINI DEEPSTACK (25% ITM)",
+    "#31 - RPT CHAMPIONSHIP - DAY 1C TURBO - 14% ITM",
+    "#43 - RPT MINI HIGH ROLLER"
    ]
   },
   "gl": {
