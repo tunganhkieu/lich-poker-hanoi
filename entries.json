@@ -1,7 +1,6 @@
 {
- "updatedAt": 1796498746575,
+ "updatedAt": 1796554929463,
  "days": [
-  "12-05",
   "12-06"
  ],
  "entries": {},
@@ -20,28 +19,32 @@
    ]
   },
   "center": {
-   "found": 9,
+   "found": 19,
    "matched": 0,
    "unmatched": [
+    "CenterP Fast & Furious - GTD 100 Entries",
+    "CPM MINI HIGHROLLER - GTD 30 ENTRIES",
+    "CenterP Daily - GTD 100 Entries",
+    "CenterP Satellite For MINI HIGHROLLER -  GTD 4 tickets",
     "CTP VIOLET VIPER- GTD 100 ENTRIES- LIVE STREAM",
     "CenterP Satellite For VIOLET VIPER -  GTD 4 tickets",
     "CenterP MORNING DEEPSTACK - GTD 100 Entries"
    ]
   },
   "royal": {
-   "found": 1165,
+   "found": 1152,
    "matched": 0,
    "unmatched": [
-    "#31 - RPT CHAMPIONSHIP - DAY 1B - 14% ITM",
-    "#39 - RPT SATURDAY KING",
-    "#33 - RPT SUPER STAR CHALLENGE - FINAL DAY",
-    "#40 - RPT HIGH ROLLER PRIME",
-    "#42 - RPT MINI DEEPSTACK (25% ITM)",
-    "#31 - RPT CHAMPIONSHIP - DAY 1C TURBO - 14% ITM",
-    "#43 - RPT MINI HIGH ROLLER",
-    "#44 - RPT RELAX EVENT (25% ITM)",
-    "#45 - RPT HAPPY NIGHT (25% ITM)",
-    "S23 - SATELLITE TO RPT CHAMPIONSHIP - 1 IN 10"
+    "S23 - SATELLITE TO RPT CHAMPIONSHIP - 1 IN 10",
+    "S24 - SATELLITE TO RPT SUNDAY MARQUESS - 1 IN 10",
+    "#31 - RPT CHAMPIONSHIP - DAY 1D - 14% ITM",
+    "#46 - RPT SUNDAY MARQUESS",
+    "#47 - RPT HIGH ROLLER TIGER CHALLENGE",
+    "#48 - RPT DEEPSTACK TURBO",
+    "#31 - RPT CHAMPIONSHIP - DAY 1E TURBO - 14% ITM",
+    "#49 - RPT MINI DEEPSTACK (25% ITM)",
+    "#50 - RPT MINI HIGH ROLLER",
+    "S26 - SATELLITE TO RPT MAIN EVENT - 1 IN 10"
    ]
   },
   "gl": {
