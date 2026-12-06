@@ -1,12 +1,13 @@
 {
- "updatedAt": 1796554929463,
+ "updatedAt": 1796584524959,
  "days": [
-  "12-06"
+  "12-06",
+  "12-07"
  ],
  "entries": {},
  "log": {
   "arena": {
-   "found": 20,
+   "found": 18,
    "matched": 0,
    "unmatched": [
     "ARENA NIGHT (15% ITM)",
@@ -14,37 +15,32 @@
     "THE GLADIATOR DASH (15%ITM)",
     "SATELLITE FOR THE GLADIATOR DASH 1IN6",
     "COLOSSEUM ARENA EXPRESS",
-    "ARENA OF GLORY MULTIDAY - DAY 2",
-    "[MAIN] SOLINVICTUS"
+    "[MAIN] LUNA CLASH"
    ]
   },
   "center": {
-   "found": 19,
+   "found": 9,
    "matched": 0,
    "unmatched": [
-    "CenterP Fast & Furious - GTD 100 Entries",
-    "CPM MINI HIGHROLLER - GTD 30 ENTRIES",
-    "CenterP Daily - GTD 100 Entries",
-    "CenterP Satellite For MINI HIGHROLLER -  GTD 4 tickets",
-    "CTP VIOLET VIPER- GTD 100 ENTRIES- LIVE STREAM",
-    "CenterP Satellite For VIOLET VIPER -  GTD 4 tickets",
+    "CENTER - P SCARLET SNAKE - GTD 100 ENTRIES",
+    "𝐒𝐀𝐓𝐄𝐋𝐋𝐈𝐓𝐄 𝐅𝐎𝐑 𝐒𝐂𝐀𝐑𝐋𝐄𝐓 𝐒𝐍𝐀𝐊𝐄 -  GTD 4 tickets",
     "CenterP MORNING DEEPSTACK - GTD 100 Entries"
    ]
   },
   "royal": {
-   "found": 1152,
+   "found": 1157,
    "matched": 0,
    "unmatched": [
-    "S23 - SATELLITE TO RPT CHAMPIONSHIP - 1 IN 10",
-    "S24 - SATELLITE TO RPT SUNDAY MARQUESS - 1 IN 10",
     "#31 - RPT CHAMPIONSHIP - DAY 1D - 14% ITM",
-    "#46 - RPT SUNDAY MARQUESS",
-    "#47 - RPT HIGH ROLLER TIGER CHALLENGE",
-    "#48 - RPT DEEPSTACK TURBO",
     "#31 - RPT CHAMPIONSHIP - DAY 1E TURBO - 14% ITM",
-    "#49 - RPT MINI DEEPSTACK (25% ITM)",
     "#50 - RPT MINI HIGH ROLLER",
-    "S26 - SATELLITE TO RPT MAIN EVENT - 1 IN 10"
+    "#51 - RPT RELAX EVENT (25% ITM)",
+    "#52 - RPT HAPPY NIGHT (25% ITM)",
+    "S27 - SATELLITE TO RPT MAIN EVENT - 1 IN 10",
+    "S29 - SATELLITE TO RPT SUPER HIGH ROLLER - 1 IN 10",
+    "S28 - SATELLITE TO RPT MONDAY BARON - 1 IN 10",
+    "RPT MAIN EVENT - DAY 1A",
+    "#53 - RPT MONDAY BARON"
    ]
   },
   "gl": {
