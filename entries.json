@@ -1,7 +1,6 @@
 {
- "updatedAt": 1796584524959,
+ "updatedAt": 1796645793988,
  "days": [
-  "12-06",
   "12-07"
  ],
  "entries": {},
@@ -19,28 +18,33 @@
    ]
   },
   "center": {
-   "found": 9,
+   "found": 24,
    "matched": 0,
    "unmatched": [
+    "CenterP Evening DeepStack Turbo - GTD 10 Entries",
+    "CenterP Fast & Furious - GTD 100 Entries",
+    "CPM MINI HIGHROLLER - GTD 30 ENTRIES",
+    "CenterP Daily - GTD 100 Entries",
+    "CenterP Satellite For MINI HIGHROLLER -  GTD 4 tickets",
     "CENTER - P SCARLET SNAKE - GTD 100 ENTRIES",
     "𝐒𝐀𝐓𝐄𝐋𝐋𝐈𝐓𝐄 𝐅𝐎𝐑 𝐒𝐂𝐀𝐑𝐋𝐄𝐓 𝐒𝐍𝐀𝐊𝐄 -  GTD 4 tickets",
     "CenterP MORNING DEEPSTACK - GTD 100 Entries"
    ]
   },
   "royal": {
-   "found": 1157,
+   "found": 1153,
    "matched": 0,
    "unmatched": [
-    "#31 - RPT CHAMPIONSHIP - DAY 1D - 14% ITM",
-    "#31 - RPT CHAMPIONSHIP - DAY 1E TURBO - 14% ITM",
-    "#50 - RPT MINI HIGH ROLLER",
-    "#51 - RPT RELAX EVENT (25% ITM)",
-    "#52 - RPT HAPPY NIGHT (25% ITM)",
     "S27 - SATELLITE TO RPT MAIN EVENT - 1 IN 10",
-    "S29 - SATELLITE TO RPT SUPER HIGH ROLLER - 1 IN 10",
     "S28 - SATELLITE TO RPT MONDAY BARON - 1 IN 10",
     "RPT MAIN EVENT - DAY 1A",
-    "#53 - RPT MONDAY BARON"
+    "#53 - RPT MONDAY BARON",
+    "#31 - RPT CHAMPIONSHIP - FINAL DAY - LIVE",
+    "#54 - RPT SUPER HIGH ROLLER - DAY 1",
+    "#55 - RPT DEEPSTACK TURBO",
+    "#56 - RPT MINI DEEPSTACK (25% ITM)",
+    "#57 - RPT MINI HIGH ROLLER",
+    "S30 - SATELLITE TO RPT MAIN EVENT - 1 IN 10"
    ]
   },
   "gl": {
