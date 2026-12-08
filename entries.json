@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796696618120,
+ "updatedAt": 1796737508844,
  "days": [
   "12-08"
  ],
@@ -18,28 +18,33 @@
    ]
   },
   "center": {
-   "found": 9,
+   "found": 24,
    "matched": 0,
    "unmatched": [
+    "CenterP Evening DeepStack Turbo - GTD 10 Entries",
+    "CenterP Fast & Furious - GTD 100 Entries",
+    "CPM MINI HIGHROLLER - GTD 30 ENTRIES",
+    "CenterP Daily - GTD 100 Entries",
+    "CenterP Satellite For MINI HR -  GTD 4 tickets",
     "ORANGE OKAPI - GTD 100 ENTRIES",
     "CenterP Satellite For ORANGE OKAPI -  GTD 4 tickets",
     "CenterP MORNING DEEPSTACK - GTD 100 Entries"
    ]
   },
   "royal": {
-   "found": 1150,
+   "found": 1155,
    "matched": 0,
    "unmatched": [
     "S31 - SATELLITE TO RPT MAIN EVENT - 1 IN 10",
-    "S33 - SATELLITE TO RPT HIGH ROLLER MEGASTACK - 1 IN 10",
-    "RPT MAIN EVENT - DAY 1B",
     "S32 - SATELLITE TO RPT TUESDAY KNIGHT - 1 IN 10",
+    "RPT MAIN EVENT - DAY 1B",
     "#60 - RPT TUESDAY KNIGHT",
     "#54 - RPT SUPER HIGH ROLLER - FINAL DAY - LIVE",
     "#61 - RPT HIGH ROLLER MEGASTACK",
     "#62 - RPT DEEPSTACK TURBO",
     "RPT MAIN EVENT - DAY 1C TURBO",
-    "#63 - RPT MINI DEEPSTACK (25% ITM)"
+    "#63 - RPT MINI DEEPSTACK (25% ITM)",
+    "#64 - RPT MINI HIGH ROLLER"
    ]
   },
   "gl": {
