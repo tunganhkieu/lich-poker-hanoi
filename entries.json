@@ -1,7 +1,7 @@
 {
- "updatedAt": 1796737508844,
+ "updatedAt": 1796775649589,
  "days": [
-  "12-08"
+  "12-09"
  ],
  "entries": {},
  "log": {
@@ -14,37 +14,27 @@
     "THE GLADIATOR DASH (15%ITM)",
     "SATELLITE FOR THE GLADIATOR DASH 1IN6",
     "COLOSSEUM ARENA EXPRESS",
-    "[MAIN] MARS BATTLEGROUND"
+    "[MAIN] MERCURY SPEEDWAY"
    ]
   },
   "center": {
-   "found": 24,
+   "found": 0,
    "matched": 0,
-   "unmatched": [
-    "CenterP Evening DeepStack Turbo - GTD 10 Entries",
-    "CenterP Fast & Furious - GTD 100 Entries",
-    "CPM MINI HIGHROLLER - GTD 30 ENTRIES",
-    "CenterP Daily - GTD 100 Entries",
-    "CenterP Satellite For MINI HR -  GTD 4 tickets",
-    "ORANGE OKAPI - GTD 100 ENTRIES",
-    "CenterP Satellite For ORANGE OKAPI -  GTD 4 tickets",
-    "CenterP MORNING DEEPSTACK - GTD 100 Entries"
-   ]
+   "unmatched": []
   },
   "royal": {
-   "found": 1155,
+   "found": 1142,
    "matched": 0,
    "unmatched": [
-    "S31 - SATELLITE TO RPT MAIN EVENT - 1 IN 10",
-    "S32 - SATELLITE TO RPT TUESDAY KNIGHT - 1 IN 10",
-    "RPT MAIN EVENT - DAY 1B",
-    "#60 - RPT TUESDAY KNIGHT",
-    "#54 - RPT SUPER HIGH ROLLER - FINAL DAY - LIVE",
-    "#61 - RPT HIGH ROLLER MEGASTACK",
-    "#62 - RPT DEEPSTACK TURBO",
-    "RPT MAIN EVENT - DAY 1C TURBO",
-    "#63 - RPT MINI DEEPSTACK (25% ITM)",
-    "#64 - RPT MINI HIGH ROLLER"
+    "S35 - SATELLITE TO RPT MAIN EVENT - 1 IN 10",
+    "RPT MAIN EVENT - DAY 1D",
+    "#67 - NO LIMIT HOLDEM (8-MAX)",
+    "#68 - RPT DEEPSTACK TURBO",
+    "RPT MAIN EVENT - DAY 1E TURBO",
+    "#69 - RPT MINI DEEPSTACK (25% ITM)",
+    "#70 - RPT MINI HIGH ROLLER",
+    "#71 - RPT RELAX EVENT (25% ITM)",
+    "#72 - RPT HAPPY NIGHT (25% ITM)"
    ]
   },
   "gl": {
