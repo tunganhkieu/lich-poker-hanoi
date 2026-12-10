@@ -1,7 +1,7 @@
 {
- "updatedAt": 1796830750667,
+ "updatedAt": 1796882187818,
  "days": [
-  "12-09"
+  "12-10"
  ],
  "entries": {},
  "log": {
@@ -14,34 +14,33 @@
     "THE GLADIATOR DASH (15%ITM)",
     "SATELLITE FOR THE GLADIATOR DASH 1IN6",
     "COLOSSEUM ARENA EXPRESS",
-    "[MAIN] MERCURY SPEEDWAY"
+    "[MAIN] JUPITER THUNDER"
    ]
   },
   "center": {
-   "found": 18,
+   "found": 12,
    "matched": 0,
    "unmatched": [
-    "CenterP Evening DeepStack Turbo - GTD 10 Entries",
-    "CenterP Fast & Furious - GTD 100 Entries",
-    "CPM MINI HIGHROLLER - GTD 30 ENTRIES",
-    "CENTER - P YELLOW YETI - GTD 100 ENTRIES LIVESTREAM",
-    "𝐒𝐀𝐓𝐄𝐋𝐋𝐈𝐓𝐄 𝐅𝐎𝐑 YELLOW YETI -  GTD 4 tickets",
+    "CENTER - P GREEN GECKO - 100 ENTRIES LIVESTREAM",
+    "TEST",
+    "𝐒𝐀𝐓𝐄𝐋𝐋𝐈𝐓𝐄 𝐅𝐎𝐑 GREEN GECKO -  GTD 4 tickets",
     "CenterP MORNING DEEPSTACK - GTD 100 Entries"
    ]
   },
   "royal": {
-   "found": 1148,
+   "found": 1147,
    "matched": 0,
    "unmatched": [
-    "S35 - SATELLITE TO RPT MAIN EVENT - 1 IN 10",
-    "RPT MAIN EVENT - DAY 1D",
-    "#67 - NO LIMIT HOLDEM (8-MAX)",
-    "#68 - RPT DEEPSTACK TURBO",
-    "RPT MAIN EVENT - DAY 1E TURBO",
-    "#69 - RPT MINI DEEPSTACK (25% ITM)",
-    "#70 - RPT MINI HIGH ROLLER",
-    "#71 - RPT RELAX EVENT (25% ITM)",
-    "#72 - RPT HAPPY NIGHT (25% ITM)"
+    "S36 - SATELLITE TO RPT BILLIONAIRE MAKER - 1 IN 10",
+    "S37 - SATELLITE TO RPT HIGH ROLLER THE FINALE - 1 IN 10",
+    "#73 - RPT BILLIONAIRE MAKER",
+    "RPT MAIN EVENT - DAY 2 - LIVE",
+    "#74 - RPT HIGH ROLLER THE FINALE - DAY 1",
+    "#75 - RPT MINI DEEPSTACK (25% ITM)",
+    "#76 - RPT MINI HIGH ROLLER",
+    "#77 - RPT RELAX EVENT (25% ITM)",
+    "#78 - RPT HAPPY NIGHT (25% ITM)",
+    "PAUSED"
    ]
   },
   "gl": {
