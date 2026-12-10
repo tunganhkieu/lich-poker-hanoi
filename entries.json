@@ -1,7 +1,7 @@
 {
- "updatedAt": 1796882187818,
+ "updatedAt": 1796938653749,
  "days": [
-  "12-10"
+  "12-11"
  ],
  "entries": {},
  "log": {
@@ -14,33 +14,32 @@
     "THE GLADIATOR DASH (15%ITM)",
     "SATELLITE FOR THE GLADIATOR DASH 1IN6",
     "COLOSSEUM ARENA EXPRESS",
-    "[MAIN] JUPITER THUNDER"
+    "[MAIN] VENUS SHOWDOWN"
    ]
   },
   "center": {
-   "found": 12,
+   "found": 9,
    "matched": 0,
    "unmatched": [
-    "CENTER - P GREEN GECKO - 100 ENTRIES LIVESTREAM",
-    "TEST",
-    "𝐒𝐀𝐓𝐄𝐋𝐋𝐈𝐓𝐄 𝐅𝐎𝐑 GREEN GECKO -  GTD 4 tickets",
+    "CTP BLUE BADGER- GTD 100 ENTRIES",
+    "CenterP Satellite For BLUE BADGER -  GTD 4 tickets",
     "CenterP MORNING DEEPSTACK - GTD 100 Entries"
    ]
   },
   "royal": {
-   "found": 1147,
+   "found": 1146,
    "matched": 0,
    "unmatched": [
-    "S36 - SATELLITE TO RPT BILLIONAIRE MAKER - 1 IN 10",
-    "S37 - SATELLITE TO RPT HIGH ROLLER THE FINALE - 1 IN 10",
-    "#73 - RPT BILLIONAIRE MAKER",
-    "RPT MAIN EVENT - DAY 2 - LIVE",
-    "#74 - RPT HIGH ROLLER THE FINALE - DAY 1",
-    "#75 - RPT MINI DEEPSTACK (25% ITM)",
-    "#76 - RPT MINI HIGH ROLLER",
-    "#77 - RPT RELAX EVENT (25% ITM)",
-    "#78 - RPT HAPPY NIGHT (25% ITM)",
-    "PAUSED"
+    "S38 - SATELLITE TO RPT THANK YOU - 1 IN 10",
+    "S39 - SATELLITE TO RPT LAST CHANCE HIGH ROLLER - 1 IN 10",
+    "#79 - RPT THANK YOU",
+    "#80 - RPT LAST CHANCE HIGH ROLLER",
+    "#81 - RPT MINI DEEPSTACK (25% ITM)",
+    "#82 - RPT MINI HIGH ROLLER",
+    "#83 - RPT RELAX EVENT (25% ITM)",
+    "#84 - RPT HAPPY NIGHT (25% ITM)",
+    "RPT MAIN EVENT - FINAL DAY - LIVE",
+    "#74 - RPT HIGH ROLLER THE FINALE - FINAL DAY - LIVE"
    ]
   },
   "gl": {
