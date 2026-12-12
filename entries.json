@@ -1,13 +1,13 @@
 {
- "updatedAt": 1797014829149,
+ "updatedAt": 1797096524557,
  "days": [
-  "12-11",
-  "12-12"
+  "12-12",
+  "12-13"
  ],
  "entries": {},
  "log": {
   "arena": {
-   "found": 18,
+   "found": 20,
    "matched": 0,
    "unmatched": [
     "ARENA NIGHT (15% ITM)",
@@ -15,36 +15,19 @@
     "THE GLADIATOR DASH (15%ITM)",
     "SATELLITE FOR THE GLADIATOR DASH 1IN6",
     "COLOSSEUM ARENA EXPRESS",
-    "[MAIN] SATURN CHRONICLES"
+    "[MAIN] SOLINVICTUS",
+    "SATELLITE FOR SOLINVICTUS 1IN6"
    ]
   },
   "center": {
-   "found": 18,
+   "found": 0,
    "matched": 0,
-   "unmatched": [
-    "CPM MINI HIGHROLLER - GTD 30 ENTRIES",
-    "CenterP Daily - GTD 100 Entries",
-    "CenterP Satellite For MINI HR -  GTD 4 tickets",
-    "CENTER P NAVI NIGHT HAWK- GTD 100 ENTRIES",
-    "𝐒𝐀𝐓𝐄𝐋𝐋𝐈𝐓𝐄 𝐅𝐎𝐑 NAVI NIGHT HAWK -  GTD 4 tickets",
-    "CenterP MORNING DEEPSTACK - GTD 100 Entries"
-   ]
+   "unmatched": []
   },
   "royal": {
-   "found": 1140,
+   "found": 1128,
    "matched": 0,
-   "unmatched": [
-    "#79 - RPT THANK YOU",
-    "#74 - RPT HIGH ROLLER THE FINALE - FINAL DAY",
-    "#80 - RPT LAST CHANCE HIGH ROLLER",
-    "#82 - RPT MINI HIGH ROLLER",
-    "#83 - RPT RELAX EVENT (25% ITM)",
-    "#84 - RPT HAPPY NIGHT (25% ITM)",
-    "RPT MAIN EVENT - FINAL DAY - LIVE",
-    "S38 - SATELLITE TO RPT THANK YOU - 1 IN 10",
-    "S39 - SATELLITE TO RPT LAST CHANCE HIGH ROLLER - 1 IN 10",
-    "#74 - RPT HIGH ROLLER THE FINALE - FINAL DAY - LIVE"
-   ]
+   "unmatched": []
   },
   "gl": {
    "found": 0,
