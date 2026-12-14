@@ -1,7 +1,8 @@
 {
- "updatedAt": 1797201484396,
+ "updatedAt": 1797271509055,
  "days": [
-  "12-14"
+  "12-14",
+  "12-15"
  ],
  "entries": {},
  "log": {
@@ -14,31 +15,27 @@
     "THE GLADIATOR DASH (15%ITM)",
     "SATELLITE FOR THE GLADIATOR DASH 1IN6",
     "COLOSSEUM ARENA EXPRESS",
-    "[MAIN] LUNA CLASH"
+    "[MAIN] MARS BATTLEGROUND"
    ]
   },
   "center": {
-   "found": 9,
+   "found": 0,
    "matched": 0,
-   "unmatched": [
-    "CENTER- P SCARLET SNAKE - GTD 100 ENTRIES",
-    "𝐒𝐀𝐓𝐄𝐋𝐋𝐈𝐓𝐄 𝐅𝐎𝐑 𝐒𝐂𝐀𝐑𝐋𝐄𝐓 𝐒𝐍𝐀𝐊𝐄 -  GTD 4 tickets",
-    "CenterP MORNING DEEPSTACK - GTD 100 Entries"
-   ]
+   "unmatched": []
   },
   "royal": {
-   "found": 1139,
+   "found": 1143,
    "matched": 0,
    "unmatched": [
+    "R - MINI DEEPSTACK (25% ITM)",
+    "R - RELAX 25% ITM",
     "R - HAPPY MORNING",
-    "R - MONDAY BARON",
+    "R - TUESDAY KNIGHT",
     "R - SPEED I (25% ITM)",
     "R - SPEED II (25% ITM)",
     "SATELLITE CREDIT 2M5",
     "R - SPEED III (25% ITM)",
     "R - DEEPSTACK TURBO",
-    "R - MINI DEEPSTACK (25% ITM)",
-    "R - RELAX 25% ITM",
     "R - HAPPY NIGHT (25% ITM)"
    ]
   },
