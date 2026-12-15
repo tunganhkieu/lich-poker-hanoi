@@ -1,8 +1,7 @@
 {
- "updatedAt": 1797271509055,
+ "updatedAt": 1797373126312,
  "days": [
-  "12-14",
-  "12-15"
+  "12-16"
  ],
  "entries": {},
  "log": {
@@ -15,27 +14,31 @@
     "THE GLADIATOR DASH (15%ITM)",
     "SATELLITE FOR THE GLADIATOR DASH 1IN6",
     "COLOSSEUM ARENA EXPRESS",
-    "[MAIN] MARS BATTLEGROUND"
+    "[MAIN] MERCURY SPEEDWAY"
    ]
   },
   "center": {
-   "found": 0,
-   "matched": 0,
-   "unmatched": []
-  },
-  "royal": {
-   "found": 1143,
+   "found": 9,
    "matched": 0,
    "unmatched": [
-    "R - MINI DEEPSTACK (25% ITM)",
-    "R - RELAX 25% ITM",
+    "CENTER-P YELLOW YETI- GTD 100 ENTRIES ( LIVE STREAM)",
+    "𝐒𝐀𝐓𝐄𝐋𝐋𝐈𝐓𝐄 𝐅𝐎𝐑 YELLOW YETI -  GTD 4 tickets",
+    "CenterP MORNING DEEPSTACK - GTD 100 Entries"
+   ]
+  },
+  "royal": {
+   "found": 1139,
+   "matched": 0,
+   "unmatched": [
     "R - HAPPY MORNING",
-    "R - TUESDAY KNIGHT",
+    "R - WEDNESDAY CASTLE",
     "R - SPEED I (25% ITM)",
     "R - SPEED II (25% ITM)",
     "SATELLITE CREDIT 2M5",
     "R - SPEED III (25% ITM)",
     "R - DEEPSTACK TURBO",
+    "R - MINI DEEPSTACK (25% ITM)",
+    "R - RELAX 25% ITM",
     "R - HAPPY NIGHT (25% ITM)"
    ]
   },
