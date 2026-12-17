@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797497989590,
+ "updatedAt": 1797521873202,
  "days": [
   "12-17"
  ],
@@ -18,9 +18,11 @@
    ]
   },
   "center": {
-   "found": 18,
+   "found": 24,
    "matched": 0,
    "unmatched": [
+    "CenterP Evening DeepStack Turbo - GTD 10 Entries",
+    "CenterP Fast & Furious - GTD 100 Entries",
     "CPM MINI HIGHROLLER - GTD 30 ENTRIES",
     "CenterP Daily - GTD 100 Entries",
     "CenterP Satellite For Mini Highroller -  GTD 4 tickets",
@@ -30,19 +32,18 @@
    ]
   },
   "royal": {
-   "found": 1145,
+   "found": 1141,
    "matched": 0,
    "unmatched": [
     "R - HAPPY MORNING",
     "R - THURSDAY DUKE - LIVESTREAM FINAL",
     "R - SPEED I (25% ITM)",
-    "R - SPEED II (25% ITM)",
     "SATELLITE CREDIT 2M5",
-    "R - SPEED III (25% ITM)",
     "R - DEEPSTACK TURBO",
     "R - MINI DEEPSTACK (25% ITM)",
     "R - RELAX 25% ITM",
-    "R - HAPPY NIGHT (25% ITM)"
+    "R - HAPPY NIGHT (25% ITM)",
+    "PAUSED"
    ]
   },
   "gl": {
