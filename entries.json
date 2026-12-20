@@ -1,7 +1,6 @@
 {
- "updatedAt": 1797706095163,
+ "updatedAt": 1797756528376,
  "days": [
-  "12-19",
   "12-20"
  ],
  "entries": {},
@@ -20,28 +19,30 @@
    ]
   },
   "center": {
-   "found": 9,
+   "found": 18,
    "matched": 0,
    "unmatched": [
+    "CPM MINI HIGHROLLER - GTD 30 ENTRIES",
+    "CenterP Daily - GTD 100 Entries",
+    "CenterP Satellite For MINI HR  -  GTD 4 tickets",
     "CENTER P VIOLET VIPER - GTD 100 ENTRIES LIVESTREAM",
     "𝐒𝐀𝐓𝐄𝐋𝐋𝐈𝐓𝐄 𝐅𝐎𝐑 VIOLET VIPER -  GTD 4 tickets",
     "CenterP MORNING DEEPSTACK - GTD 100 Entries"
    ]
   },
   "royal": {
-   "found": 1145,
+   "found": 1141,
    "matched": 0,
    "unmatched": [
-    "R - SATURDAY KING - LIVESTREAM FINAL",
+    "R - HAPPY MORNING",
+    "R - SUNDAY MARQUESS - LIVESTREAM FINAL",
+    "R - SPEED I (25% ITM)",
+    "R - SPEED III (25% ITM)",
+    "R - DEEPSTACK TURBO",
+    "R - MINI DEEPSTACK (25% ITM)",
     "R - RELAX 25% ITM",
     "R - HAPPY NIGHT (25% ITM)",
-    "R - HAPPY MORNING",
-    "R - SUNDAY MARQUESS",
-    "R - SPEED I (25% ITM)",
-    "R - SPEED II (25% ITM)",
-    "SATELLITE CREDIT 2M5",
-    "R - SPEED III (25% ITM)",
-    "R - DEEPSTACK TURBO"
+    "PAUSED"
    ]
   },
   "gl": {
