@@ -1,7 +1,6 @@
 {
- "updatedAt": 1797881757898,
+ "updatedAt": 1797932348347,
  "days": [
-  "12-21",
   "12-22"
  ],
  "entries": {},
@@ -19,28 +18,33 @@
    ]
   },
   "center": {
-   "found": 12,
+   "found": 24,
    "matched": 0,
    "unmatched": [
-    "FINAL DAY_TEST",
+    "CenterP Evening DeepStack Turbo - GTD 10 Entries",
+    "CenterP Fast & Furious - GTD 100 Entries",
+    "CPM MINI HIGHROLLER - GTD 30 ENTRIES",
+    "CenterP Daily - GTD 100 Entries",
+    "CenterP Satellite For MINI HIGHROLLER -  GTD 4 tickets",
     "ORANGE OKAPI - GTD 100 ENTRIES",
     "CenterP Satellite For ORANGE OKAPI -  GTD 4 tickets",
     "CenterP MORNING DEEPSTACK - GTD 100 Entries"
    ]
   },
   "royal": {
-   "found": 1138,
+   "found": 1143,
    "matched": 0,
    "unmatched": [
     "R - HAPPY MORNING",
-    "R - TUESDAY KNIGHT",
+    "R - TUESDAY KNIGHT - LIVESTREAM FINAL",
     "R - SPEED I (25% ITM)",
     "R - SPEED II (25% ITM)",
     "R - SPEED III (25% ITM)",
     "R - DEEPSTACK TURBO",
     "R - MINI DEEPSTACK (25% ITM)",
     "R - RELAX 25% ITM",
-    "R - HAPPY NIGHT (25% ITM)"
+    "R - HAPPY NIGHT (25% ITM)",
+    "PAUSED"
    ]
   },
   "gl": {
