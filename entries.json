@@ -1,7 +1,7 @@
 {
- "updatedAt": 1798131016697,
+ "updatedAt": 1798148589380,
  "days": [
-  "12-24"
+  "12-25"
  ],
  "entries": {},
  "log": {
@@ -14,37 +14,27 @@
     "THE GLADIATOR DASH (15%ITM)",
     "SATELLITE FOR THE GLADIATOR DASH 1IN6",
     "COLOSSEUM ARENA EXPRESS",
-    "[MAIN] JUPITER THUNDER"
+    "[MAIN] VENUS SHOWDOWN"
    ]
   },
   "center": {
-   "found": 22,
+   "found": 0,
    "matched": 0,
-   "unmatched": [
-    "CenterP Evening DeepStack Turbo - GTD 10 Entries",
-    "CenterP Fast & Furious - GTD 100 Entries",
-    "CPM MINI HIGHROLLER - GTD 30 ENTRIES",
-    "CenterP Daily - GTD 100 Entries",
-    "𝐒𝐀𝐓𝐄𝐋𝐋𝐈𝐓𝐄 𝐅𝐎𝐑 MINI HIGH ROLLER -  GTD 4 tickets",
-    "GREEN GECKO -GTD 100 ENTRIES",
-    "CenterP Satellite For GREEN GECKO -  GTD 4 tickets",
-    "MORNING DEEPSTACK - GTD 100 Entries"
-   ]
+   "unmatched": []
   },
   "royal": {
-   "found": 1143,
+   "found": 1138,
    "matched": 0,
    "unmatched": [
     "R - HAPPY MORNING",
-    "R - THURSDAY DUKE - LIVESTREAM FINAL",
+    "R - FRIDAY VISCOUNT",
     "R - SPEED I (25% ITM)",
     "R - SPEED II (25% ITM)",
     "R - SPEED III (25% ITM)",
     "R - DEEPSTACK TURBO",
     "R - MINI DEEPSTACK (25% ITM)",
     "R - RELAX 25% ITM",
-    "R - HAPPY NIGHT (25% ITM)",
-    "PAUSED"
+    "R - HAPPY NIGHT (25% ITM)"
    ]
   },
   "gl": {
