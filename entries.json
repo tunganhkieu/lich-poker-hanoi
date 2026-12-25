@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798148589380,
+ "updatedAt": 1798191487829,
  "days": [
   "12-25"
  ],
@@ -18,23 +18,31 @@
    ]
   },
   "center": {
-   "found": 0,
+   "found": 18,
    "matched": 0,
-   "unmatched": []
+   "unmatched": [
+    "CPM MINI HIGHROLLER - GTD 30 ENTRIES",
+    "CenterP Daily - GTD 100 Entries",
+    "CenterP Satellite For MINI HIGHROLLER -  GTD 4 tickets",
+    "CENTER- P BLUE BADGER - 100 Entries",
+    "SATELLITE FOR BLUE BADGER -  GTD 4 tickets",
+    "CenterP MORNING DEEPSTACK - GTD 100 Entries"
+   ]
   },
   "royal": {
-   "found": 1138,
+   "found": 1146,
    "matched": 0,
    "unmatched": [
     "R - HAPPY MORNING",
-    "R - FRIDAY VISCOUNT",
-    "R - SPEED I (25% ITM)",
+    "R - FRIDAY VISCOUNT - LIVESTREAM FINAL",
+    "11H00 - SPEED I (25% ITM)",
+    "12H00 - SPEED I (25% ITM) - GTD 10M",
+    "13H00 - SPEED I 25% ITM",
     "R - SPEED II (25% ITM)",
-    "R - SPEED III (25% ITM)",
+    "14H00 - SPEED I 25% ITM",
     "R - DEEPSTACK TURBO",
-    "R - MINI DEEPSTACK (25% ITM)",
-    "R - RELAX 25% ITM",
-    "R - HAPPY NIGHT (25% ITM)"
+    "16H00 - SPEED I 25% ITM",
+    "R - MINI DEEPSTACK (25% ITM)"
    ]
   },
   "gl": {
