@@ -1,12 +1,12 @@
 {
- "updatedAt": 1798389433001,
+ "updatedAt": 1798405176129,
  "days": [
-  "12-27"
+  "12-28"
  ],
  "entries": {},
  "log": {
   "arena": {
-   "found": 22,
+   "found": 18,
    "matched": 0,
    "unmatched": [
     "ARENA NIGHT (15% ITM)",
@@ -14,40 +14,18 @@
     "THE GLADIATOR DASH (15%ITM)",
     "SATELLITE FOR THE GLADIATOR DASH 1IN6",
     "COLOSSEUM ARENA EXPRESS",
-    "[MAIN] SOLINVICTUS",
-    "SATELLITE FOR SOLINVICTUS 1IN6",
-    "IMPERIAL SECRETS"
+    "[MAIN] LUNA CLASH"
    ]
   },
   "center": {
-   "found": 15,
+   "found": 0,
    "matched": 0,
-   "unmatched": [
-    "CenterP Evening DeepStack Turbo - GTD 10 Entries",
-    "CenterP Fast & Furious - GTD 100 Entries",
-    "CPM MINI HIGHROLLER - GTD 30 ENTRIES",
-    "CenterP Daily - GTD 100 Entries",
-    "CenterP Satellite For MINI HIGHROLLER -  GTD 4 tickets",
-    "VIOLET VIPER - GTD 100 ENTRIES",
-    "CenterP Satellite For VIOLET VIPER -  GTD 4 tickets",
-    "CenterP MORNING DEEPSTACK - GTD 100 Entries"
-   ]
+   "unmatched": []
   },
   "royal": {
-   "found": 1144,
+   "found": 1129,
    "matched": 0,
-   "unmatched": [
-    "R - HAPPY MORNING",
-    "R - SUNDAY MARQUESS - LIVESTREAM FINAL",
-    "11H00 - SPEED I (25% ITM)",
-    "13H00 - SPEED I (25% ITM)",
-    "14H00 - SPEED I (25% ITM)",
-    "R - DEEPSTACK TURBO",
-    "16H00 - SPEED I (25% ITM)",
-    "R - MINI DEEPSTACK (25% ITM)",
-    "R - RELAX 25% ITM",
-    "R - HAPPY NIGHT (25% ITM)"
-   ]
+   "unmatched": []
   },
   "gl": {
    "found": 0,
