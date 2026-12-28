@@ -1,12 +1,12 @@
 {
- "updatedAt": 1798453837544,
+ "updatedAt": 1798492098130,
  "days": [
-  "12-28"
+  "12-29"
  ],
  "entries": {},
  "log": {
   "arena": {
-   "found": 18,
+   "found": 22,
    "matched": 0,
    "unmatched": [
     "ARENA NIGHT (15% ITM)",
@@ -14,34 +14,27 @@
     "THE GLADIATOR DASH (15%ITM)",
     "SATELLITE FOR THE GLADIATOR DASH 1IN6",
     "COLOSSEUM ARENA EXPRESS",
-    "[MAIN] LUNA CLASH"
+    "[MAIN] MARS BATTLEGROUND",
+    "SATELLITE FOR MARS BATTLEGROUND 1IN6",
+    "IMPERIAL SECRETS"
    ]
   },
   "center": {
-   "found": 16,
+   "found": 6,
    "matched": 0,
    "unmatched": [
-    "CenterP Evening DeepStack Turbo - GTD 10 Entries",
-    "CenterP Fast & Furious - GTD 100 Entries",
-    "CPM MINI HIGHROLLER - GTD 30 ENTRIES",
-    "CenterP Daily - GTD 100 Entries",
-    "CenterP Satellite For MINI HIGROLLER  -  GTD 4 tickets",
-    "CTP SCARLET SNAKE- GTD 100 ENTRIES- LIVE STREAM",
-    "𝐒𝐀𝐓𝐄𝐋𝐋𝐈𝐓𝐄 𝐅𝐎𝐑 SCARLET SNAKE -  GTD 4 tickets",
+    "𝐂𝐞𝐧𝐭𝐞𝐫-𝐏 ORANGE OKAPI - GTD: 100 Entries",
+    "𝐒𝐀𝐓𝐄𝐋𝐋𝐈𝐓𝐄 𝐅𝐎𝐑 ORANGE OKAPI -  GTD 4 tickets",
     "CenterP MORNING DEEPSTACK - GTD 100 Entries"
    ]
   },
   "royal": {
-   "found": 1143,
+   "found": 1135,
    "matched": 0,
    "unmatched": [
     "R - HAPPY MORNING",
-    "11H00 - SPEED I (25% ITM)",
-    "R - MONDAY BARON (8-MAX) - LIVESTREAM FT",
-    "13H00 - SPEED I (25% ITM)",
-    "14H00 - SPEED I (25% ITM)",
+    "R - TUESDAY KNIGHT",
     "R - DEEPSTACK TURBO",
-    "16H00 - SPEED I (25% ITM)",
     "R - MINI DEEPSTACK (25% ITM)",
     "R - RELAX 25% ITM",
     "R - HAPPY NIGHT (25% ITM)"
