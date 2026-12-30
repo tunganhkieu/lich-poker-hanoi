@@ -1,12 +1,12 @@
 {
- "updatedAt": 1798538994996,
+ "updatedAt": 1798624903988,
  "days": [
-  "12-29"
+  "12-30"
  ],
  "entries": {},
  "log": {
   "arena": {
-   "found": 22,
+   "found": 18,
    "matched": 0,
    "unmatched": [
     "ARENA NIGHT (15% ITM)",
@@ -14,38 +14,36 @@
     "THE GLADIATOR DASH (15%ITM)",
     "SATELLITE FOR THE GLADIATOR DASH 1IN6",
     "COLOSSEUM ARENA EXPRESS",
-    "[MAIN] MARS BATTLEGROUND",
-    "SATELLITE FOR MARS BATTLEGROUND 1IN6",
-    "IMPERIAL SECRETS"
+    "[MAIN] MERCURY SPEEDWAY"
    ]
   },
   "center": {
    "found": 14,
    "matched": 0,
    "unmatched": [
-    "CenterP Fast & Furious - GTD 100 Entries",
     "CPM MINI HIGHROLLER - GTD 30 ENTRIES",
+    "TRACKER",
     "CenterP Daily - GTD 100 Entries",
-    "CenterP Satellite For MINI HIGHROLLER -  GTD 4 tickets",
-    "CENTER- P ORANGE OKAPI - GTD: 100 Entries",
-    "SATELLITE FOR ORANGE OKAPI -  GTD 4 tickets",
-    "CENTER-P MORNING DEEPSTACK - GTD 100 Entries"
+    "CenterP Satellite For MINI HIGH ROLLER -  GTD 4 tickets",
+    "YELLOW YETI - GTD 100 ENTRIES",
+    "CenterP Satellite For YELLOW YETI -  GTD 4 tickets",
+    "CenterP MORNING DEEPSTACK - GTD 100 Entries"
    ]
   },
   "royal": {
-   "found": 1143,
+   "found": 1145,
    "matched": 0,
    "unmatched": [
-    "R - HAPPY MORNING",
-    "R - TUESDAY KNIGHT - LIVESTREAM FT",
+    "WEDNESDAY CASTLE - GTD 100M",
     "11H00 - SPEED I (25% ITM)",
+    "BILLIONAIRE MAKER (8-MAX) - LIVESTREAM FT",
     "12H00 - SPEED I (25% ITM)",
+    "13H00 - SPEED I (25% ITM)",
     "14H00 - SPEED I (25% ITM)",
     "15H00 - SPEED I (25% ITM)",
     "R - DEEPSTACK TURBO",
-    "16H - SPEED I (25% ITM)",
-    "R - MINI DEEPSTACK (25% ITM)",
-    "R - RELAX 25% ITM"
+    "16H00 - SPEED I (25% ITM)",
+    "R - MINI DEEPSTACK (25% ITM)"
    ]
   },
   "gl": {
