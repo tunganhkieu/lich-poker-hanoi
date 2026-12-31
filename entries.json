@@ -1,7 +1,6 @@
 {
- "updatedAt": 1798738558463,
+ "updatedAt": 1798757437038,
  "days": [
-  "12-31",
   "01-01"
  ],
  "entries": {},
@@ -24,17 +23,15 @@
    "unmatched": []
   },
   "royal": {
-   "found": 1145,
+   "found": 1135,
    "matched": 0,
    "unmatched": [
-    "R - THURSDAY DUKE - LIVESTREAM FT",
+    "R - HAPPY MORNING",
+    "BILLIONAIRE MAKER (8-MAX)",
     "R - DEEPSTACK TURBO",
     "R - MINI DEEPSTACK (25% ITM)",
     "R - RELAX 25% ITM",
-    "R - HAPPY NIGHT (25% ITM)",
-    "R - HAPPY MORNING",
-    "BILLIONAIRE MAKER (8-MAX)",
-    "PAUSED"
+    "R - HAPPY NIGHT (25% ITM)"
    ]
   },
   "gl": {
