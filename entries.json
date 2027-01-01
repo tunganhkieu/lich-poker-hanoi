@@ -1,7 +1,8 @@
 {
- "updatedAt": 1798799075455,
+ "updatedAt": 1798827693223,
  "days": [
-  "01-01"
+  "01-01",
+  "01-02"
  ],
  "entries": {},
  "log": {
@@ -11,9 +12,9 @@
    "unmatched": [
     "ARENA NIGHT (15% ITM)",
     "HYPER CLASH",
-    "ARENA OF GLORY MULTIDAY - DAY 1D",
+    "ARENA OF GLORY MULTIDAY - DAY 1F",
     "COLOSSEUM ARENA EXPRESS",
-    "ARENA OF GLORY MULTIDAY - DAY 1C",
+    "ARENA OF GLORY MULTIDAY - DAY 1E",
     "SATELLITE FOR ARENA OF GLORY MULTIDAY 1IN6"
    ]
   },
@@ -23,18 +24,16 @@
    "unmatched": []
   },
   "royal": {
-   "found": 1141,
+   "found": 1143,
    "matched": 0,
    "unmatched": [
-    "R - HAPPY MORNING",
     "BILLIONAIRE MAKER (8-MAX)",
-    "14H00 - SPEED I (25% ITM)",
     "R - DEEPSTACK TURBO",
-    "16H00 - SPEED I (25% ITM)",
-    "R - MINI DEEPSTACK (25% ITM)",
-    "18H00 - SPEED I (25% ITM)",
     "R - RELAX 25% ITM",
-    "R - HAPPY NIGHT (25% ITM)"
+    "R - HAPPY NIGHT (25% ITM)",
+    "R - HAPPY MORNING",
+    "R - SATURDAY KING",
+    "R - MINI DEEPSTACK (25% ITM)"
    ]
   },
   "gl": {
