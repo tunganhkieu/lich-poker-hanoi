@@ -1,7 +1,6 @@
 {
- "updatedAt": 1798827693223,
+ "updatedAt": 1798882941592,
  "days": [
-  "01-01",
   "01-02"
  ],
  "entries": {},
@@ -19,21 +18,26 @@
    ]
   },
   "center": {
-   "found": 0,
-   "matched": 0,
-   "unmatched": []
-  },
-  "royal": {
-   "found": 1143,
+   "found": 2,
    "matched": 0,
    "unmatched": [
-    "BILLIONAIRE MAKER (8-MAX)",
-    "R - DEEPSTACK TURBO",
-    "R - RELAX 25% ITM",
-    "R - HAPPY NIGHT (25% ITM)",
+    "TEST"
+   ]
+  },
+  "royal": {
+   "found": 1144,
+   "matched": 0,
+   "unmatched": [
     "R - HAPPY MORNING",
-    "R - SATURDAY KING",
-    "R - MINI DEEPSTACK (25% ITM)"
+    "11H00 - SPEED I (25% ITM)",
+    "R - SATURDAY KING - LIVESTREAM FT",
+    "12H00 - SPEED I (25% ITM)",
+    "12H30 - SPEED 3M3 (25% ITM)",
+    "15H00 - SPEED I (25% ITM)",
+    "R - DEEPSTACK TURBO",
+    "16H00 - SPEED I (25% ITM)",
+    "R - MINI DEEPSTACK (25% ITM)",
+    "R - RELAX 25% ITM"
    ]
   },
   "gl": {
